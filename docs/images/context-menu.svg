@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
+  <rect width="760" height="360" rx="18" fill="#F3F4F6"/>
+
+  <!-- Folder icon -->
+  <g transform="translate(60,70)">
+    <path d="M0 14 a6 6 0 0 1 6 -6 h34 l10 10 h44 a6 6 0 0 1 6 6 v62 a6 6 0 0 1 -6 6 h-88 a6 6 0 0 1 -6 -6 z" fill="#F4C542"/>
+    <path d="M0 30 h100 v56 a6 6 0 0 1 -6 6 h-88 a6 6 0 0 1 -6 -6 z" fill="#F7D46B"/>
+    <text x="50" y="120" text-anchor="middle" fill="#374151" font-size="14">company-api</text>
+    <text x="50" y="150" text-anchor="middle" fill="#6B7280" font-size="12">right-click ↗</text>
+  </g>
+
+  <!-- Menu -->
+  <g transform="translate(220,30)">
+    <rect width="380" height="300" rx="10" fill="#2B2B2B" stroke="#444" />
+    <g font-size="15" fill="#F3F4F6">
+      <text x="54" y="40" font-weight="700">Open</text>
+      <text x="54" y="80">Open in Terminal</text>
+      <rect x="20" y="66" width="20" height="16" rx="3" fill="#4B5563"/>
+      <line x1="16" y1="100" x2="364" y2="100" stroke="#444"/>
+
+      <rect x="20" y="118" width="20" height="20" rx="4" fill="#007ACC"/>
+      <path d="M26 124 l8 4 l-8 4" stroke="#fff" stroke-width="2" fill="none"/>
+      <text x="54" y="134">Open with Code</text>
+      <text x="364" y="134" text-anchor="end" fill="#9CA3AF" font-size="12">personal</text>
+
+      <rect x="10" y="152" width="360" height="44" rx="8" fill="#3A2222" stroke="#D9534F" stroke-width="2"/>
+      <rect x="20" y="164" width="20" height="20" rx="4" fill="#007ACC"/>
+      <path d="M26 170 l8 4 l-8 4" stroke="#fff" stroke-width="2" fill="none"/>
+      <text x="54" y="180" font-weight="700">Open with Code - Work</text>
+      <rect x="296" y="164" width="62" height="22" rx="11" fill="#8B1E1E"/>
+      <text x="327" y="180" text-anchor="middle" font-size="12" font-weight="700">work</text>
+
+      <line x1="16" y1="214" x2="364" y2="214" stroke="#444"/>
+      <rect x="20" y="230" width="20" height="20" rx="4" fill="#1D4ED8"/>
+      <text x="54" y="246">Scan with Microsoft Defender…</text>
+      <text x="54" y="284" fill="#9CA3AF">Show more options</text>
+    </g>
+  </g>
+
+  <text x="640" y="185" fill="#8B1E1E" font-size="14" font-weight="700">Added by</text>
+  <text x="640" y="205" fill="#8B1E1E" font-size="14" font-weight="700">setup.ps1</text>
+  <path d="M636 190 L606 190" stroke="#8B1E1E" stroke-width="2"/>
+</svg>

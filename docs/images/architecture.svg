@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/>
+    </marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#C2603F"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="700" rx="18" fill="#FFFFFF" stroke="#E5E7EB"/>
+
+  <text x="600" y="50" text-anchor="middle" fill="#111827" font-size="24" font-weight="700">How it works</text>
+  <text x="600" y="78" text-anchor="middle" fill="#6B7280" font-size="15">Two VS Code instances, two logins, one set of shared folders</text>
+
+  <!-- Row 1: VS Code instances -->
+  <g>
+    <rect x="90" y="110" width="420" height="96" rx="12" fill="#EEF5FC" stroke="#007ACC" stroke-width="2"/>
+    <rect x="90" y="110" width="8" height="96" rx="4" fill="#007ACC"/>
+    <text x="120" y="146" fill="#0B3B60" font-size="20" font-weight="700">VS Code</text>
+    <text x="120" y="172" fill="#374151" font-size="14">Your normal install · Personal account</text>
+    <text x="120" y="192" fill="#6B7280" font-size="13" font-family="Consolas, Menlo, monospace">uses ~/.claude (default)</text>
+  </g>
+  <g>
+    <rect x="690" y="110" width="420" height="96" rx="12" fill="#FBEFEF" stroke="#8B1E1E" stroke-width="2"/>
+    <rect x="690" y="110" width="8" height="96" rx="4" fill="#8B1E1E"/>
+    <text x="720" y="146" fill="#5A1414" font-size="20" font-weight="700">VS Code - Work</text>
+    <text x="720" y="172" fill="#374151" font-size="14">--user-data-dir Code-Work · Work account</text>
+    <text x="720" y="192" fill="#6B7280" font-size="13" font-family="Consolas, Menlo, monospace">CLAUDE_CONFIG_DIR=~/.claude-work</text>
+  </g>
+
+  <line x1="300" y1="206" x2="300" y2="246" stroke="#6b7280" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="900" y1="206" x2="900" y2="246" stroke="#6b7280" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Row 2: config folders -->
+  <g>
+    <rect x="90" y="250" width="420" height="120" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+    <text x="114" y="284" fill="#111827" font-size="18" font-weight="700" font-family="Consolas, Menlo, monospace">~/.claude</text>
+    <text x="114" y="312" fill="#374151" font-size="14">🔑  Login: personal account</text>
+    <text x="114" y="336" fill="#374151" font-size="14">⚙  settings.json · CLAUDE.md</text>
+    <text x="114" y="358" fill="#6B7280" font-size="13">Owns the real shared folders ↓</text>
+  </g>
+  <g>
+    <rect x="690" y="250" width="420" height="120" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+    <text x="714" y="284" fill="#111827" font-size="18" font-weight="700" font-family="Consolas, Menlo, monospace">~/.claude-work</text>
+    <text x="714" y="312" fill="#374151" font-size="14">🔑  Login: work account</text>
+    <text x="714" y="336" fill="#374151" font-size="14">⚙  settings.json (copy) · CLAUDE.md (imports main)</text>
+    <text x="714" y="358" fill="#6B7280" font-size="13">Junctions that point to ~/.claude ↓</text>
+  </g>
+
+  <line x1="300" y1="370" x2="300" y2="424" stroke="#6b7280" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="900" y1="370" x2="900" y2="424" stroke="#C2603F" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrO)"/>
+  <text x="314" y="402" fill="#6B7280" font-size="13">real folders</text>
+  <text x="914" y="402" fill="#C2603F" font-size="13" font-weight="600">junctions (links)</text>
+
+  <!-- Row 3: shared -->
+  <rect x="90" y="428" width="1020" height="160" rx="14" fill="#FDF4EF" stroke="#D97757" stroke-width="2"/>
+  <text x="600" y="462" text-anchor="middle" fill="#7A3A22" font-size="18" font-weight="700">Shared by both accounts</text>
+
+  <g font-size="14" font-family="Consolas, Menlo, monospace">
+    <g transform="translate(120,482)">
+      <rect width="300" height="40" rx="8" fill="#FFFFFF" stroke="#E8B9A3"/>
+      <text x="14" y="25" fill="#111827">projects/</text>
+      <text x="110" y="25" fill="#6B7280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">memory + chat history</text>
+    </g>
+    <g transform="translate(450,482)">
+      <rect width="300" height="40" rx="8" fill="#FFFFFF" stroke="#E8B9A3"/>
+      <text x="14" y="25" fill="#111827">file-history/</text>
+      <text x="140" y="25" fill="#6B7280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">checkpoints (rewind)</text>
+    </g>
+    <g transform="translate(780,482)">
+      <rect width="300" height="40" rx="8" fill="#FFFFFF" stroke="#E8B9A3"/>
+      <text x="14" y="25" fill="#111827">plans/  tasks/</text>
+      <text x="150" y="25" fill="#6B7280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">plans and to-dos</text>
+    </g>
+    <g transform="translate(120,532)">
+      <rect width="300" height="40" rx="8" fill="#FFFFFF" stroke="#E8B9A3"/>
+      <text x="14" y="25" fill="#111827">skills/</text>
+      <text x="90" y="25" fill="#6B7280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">your installed skills</text>
+    </g>
+    <g transform="translate(450,532)">
+      <rect width="300" height="40" rx="8" fill="#FFFFFF" stroke="#E8B9A3"/>
+      <text x="14" y="25" fill="#111827">plugins/</text>
+      <text x="100" y="25" fill="#6B7280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">plugins + marketplaces</text>
+    </g>
+    <g transform="translate(780,532)">
+      <rect width="300" height="40" rx="8" fill="#FFFFFF" stroke="#E8B9A3"/>
+      <text x="14" y="25" fill="#111827">agents/  commands/</text>
+      <text x="180" y="25" fill="#6B7280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">custom tools</text>
+    </g>
+  </g>
+
+  <!-- Row 4: project -->
+  <rect x="300" y="612" width="600" height="56" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="600" y="638" text-anchor="middle" fill="#14532D" font-size="15" font-weight="700">Inside every project:  CLAUDE.md</text>
+  <text x="600" y="658" text-anchor="middle" fill="#166534" font-size="13">Lives in the repo, so any account that opens the project reads it</text>
+</svg>
